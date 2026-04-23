@@ -47,15 +47,15 @@ Nhấn Ctrl + R (rất quan trọng để thấy request)
 Dòng đầu tiên thường là:
 Type: document
 Status: 200
-👉 Khoanh vào cột Status
+Khoanh vào cột Status
 (2) Tổng thời gian load trang
 Nhìn góc dưới (bottom bar) sẽ thấy:
 Finish: X ms hoặc Load: X s
-👉 Khoanh vào dòng này
+Khoanh vào dòng này
 (3) Một request trả về file CSS
 Tìm dòng có:
 Type: stylesheet
-👉 Khoanh vào dòng đó
+Khoanh vào dòng đó
 5. Mẹo để dễ nhìn hơn
 Tick vào "Disable cache"
 Tick "Preserve log" nếu cần
